@@ -14,7 +14,29 @@ Before Microsoft, I researched marine sensor-data quality at Western Norway Univ
 
 ## Selected projects
 
-### 1. Subsea Lens
+### 1. AdapAD
+**Detect anomalies without assuming the sensor stream stays the same.**
+
+A semi-supervised, **concept-drift-adaptive anomaly detector** for univariate marine sensor streams. The repository includes expert-labelled data, benchmark results, validation experiments, and replication instructions.
+
+Published in **Internet of Things, 2024**. My PhD work also integrated AdapAD into the Azure-hosted Smart Ocean platform.
+
+**Focus:** Python, streaming time series, concept drift, industrial data quality.
+
+[Code and experiments](https://github.com/ntnguyen-so/AdapAD_alg) | [Published paper](https://www.sciencedirect.com/science/article/pii/S254266052400355X)
+
+### 2. MuMSAD
+**Choose an anomaly detector that can help explain what went wrong.**
+
+An interpretable AutoML framework for selecting among **10 multivariate anomaly detectors**. It supports marine data-quality control and root-cause analysis, including identification of malfunctioning sensors.
+
+The repository includes deep-learning and feature-based selectors, benchmark tooling, and reproducibility guides.
+
+**Focus:** Python, multivariate time series, model selection, interpretable anomaly detection.
+
+[Code and methods](https://github.com/ntnguyen-so/MuMSAD_framework) | [Research paper](https://inria.hal.science/hal-05630535/file/ieeebigdata25-marineanomalies.pdf)
+
+### 3. Subsea Lens
 **From a wall of pressure alerts to an evidence-backed inspection decision.**
 
 A full-stack, multi-agent demonstration for subsea pipeline monitoring. Three agents assess sensor quality, investigate possible causes, and assemble an operator report; an additional review checks the report against its sources.
@@ -29,7 +51,7 @@ The dashboard brings together a simulated **11.2 km pipeline network, 112 pressu
 
 *Synthetic-data demonstration, not a deployed safety system. Engineers review findings before acting.*
 
-### 2. Inspection Finding Triage
+### 4. Inspection Finding Triage
 **Let the model propose. Let the code validate. Let the engineer approve.**
 
 A Python workflow that turns **21 offshore inspection findings** and an equipment registry into structured draft maintenance tickets. The model proposes assessments and planning text; deterministic checks validate evidence and coverage, calculate urgency, and apply review rules.
@@ -41,28 +63,6 @@ The complete batch is written only when every finding has a valid ticket. Otherw
 [Code and walkthrough](https://github.com/ntnguyen-so/inspection-finding-triage) | [Architecture and decisions](https://github.com/ntnguyen-so/inspection-finding-triage/blob/main/DESIGN.md) | [Recorded evaluations](https://github.com/ntnguyen-so/inspection-finding-triage/tree/main/eval/results)
 
 *Engineering case study; not a claim of live offshore deployment.*
-
-### 3. MuMSAD
-**Choose an anomaly detector that can help explain what went wrong.**
-
-An interpretable AutoML framework for selecting among **10 multivariate anomaly detectors**. It supports marine data-quality control and root-cause analysis, including identification of malfunctioning sensors.
-
-The repository includes deep-learning and feature-based selectors, benchmark tooling, and reproducibility guides.
-
-**Focus:** Python, multivariate time series, model selection, interpretable anomaly detection.
-
-[Code and methods](https://github.com/ntnguyen-so/MuMSAD_framework) | [Research paper](https://inria.hal.science/hal-05630535/file/ieeebigdata25-marineanomalies.pdf)
-
-### 4. AdapAD
-**Detect anomalies without assuming the sensor stream stays the same.**
-
-A semi-supervised, **concept-drift-adaptive anomaly detector** for univariate marine sensor streams. The repository includes expert-labelled data, benchmark results, validation experiments, and replication instructions.
-
-Published in **Internet of Things, 2024**. My PhD work also integrated AdapAD into the Azure-hosted Smart Ocean platform.
-
-**Focus:** Python, streaming time series, concept drift, industrial data quality.
-
-[Code and experiments](https://github.com/ntnguyen-so/AdapAD_alg) | [Published paper](https://www.sciencedirect.com/science/article/pii/S254266052400355X)
 
 ---
 
