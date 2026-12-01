@@ -10,7 +10,7 @@ I turn operational problems into working AI systems, from stakeholder requiremen
 
 - **Production AI agents at Microsoft.** I architect and lead multi-agent workflows for Microsoft 365 cloud-cost support. They enable **one on-call engineer to handle up to 20 incidents and requests per day**, covering evidence gathering, investigation, customer-ready responses, and proposed code changes.
 - **Technical ownership at financial scale.** I own technical delivery of FinOps for an approximately **$700M FY27 Microsoft 365 cloud-cost portfolio**. I also lead COGS Radar's evolution toward proactive cost-regression detection and AI-assisted investigation. The **wider cost-saving initiative delivered $19.9M in realized savings**.
-- **Industry-facing, end-to-end ML engineering.** During my PhD, I worked directly with marine-industry partners to turn data-quality requirements into ML systems. I integrated AdapAD into **Azure-hosted Smart Ocean**, which supplies data to the Norwegian Marine Data Center. I co-authored requirements guidance and a reuse roadmap based on **14 interviews across 7 organizations, covering 9 use cases**.
+- **Industry-facing, end-to-end ML engineering.** During my PhD, I worked directly with marine-industry partners to turn data-quality requirements into ML systems. I integrated AdapAD into **Azure-hosted Smart Ocean**, which supplies data to the Norwegian Marine Data Center.
 - **Experience beyond the prototype.** At CODIX, I developed financial software supporting approximately **40,000 concurrent users and at least 100,000 daily transactions**. At Renesas, I led **five engineers** to deliver an embedded C/C++ library on schedule, with no reported defects after release.
 
 ## Selected projects
